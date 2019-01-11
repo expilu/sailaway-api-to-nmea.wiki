@@ -1,1 +1,1 @@
-Welcome to the sailaway-api-to-nmea wiki!
+Welcome to the Sailaway to NMEA wiki!
